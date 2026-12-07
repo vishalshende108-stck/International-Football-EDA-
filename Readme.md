@@ -1,9 +1,5 @@
 # International Football Exploratory Data Analysis (EDA)
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458)
-![Visualization](https://img.shields.io/badge/Matplotlib%20%7C%20Seaborn-EDA-2ca02c)
-
 An end-to-end exploratory data analysis of international men's football matches, goalscorers, and penalty shootouts using Python (`pandas`, `matplotlib`, and `seaborn`). This project explores historical match outcomes, home-field advantage, goal-timing distributions, set-piece shares, and penalty shootout trends across competitions and national teams.
 
 ---
